@@ -1,0 +1,54 @@
+{
+  "user": "ProCreations",
+  "updated_at": "2026-12-26T21:26:24.503Z",
+  "total_downloads_all_time": 2272171,
+  "total_downloads_30d": 39314,
+  "models_downloads_all_time": 2241012,
+  "datasets_downloads_all_time": 31159,
+  "models": 113,
+  "datasets": 44,
+  "spaces": 367,
+  "followers": 399,
+  "top_families": [
+    {
+      "key": "grug",
+      "label": "Grug Series",
+      "sub": "concise reasoning · 27B / 35B / 9B / 3B",
+      "all": 2110170,
+      "d30": 15664,
+      "repos": 32
+    },
+    {
+      "key": "bonsai",
+      "label": "Ternary-Bonsai-2-27B",
+      "sub": "MTP + DFlash2 + GGUF",
+      "all": 74793,
+      "d30": 2982,
+      "repos": 3
+    },
+    {
+      "key": "mimo",
+      "label": "MiMo-V2.6-Flash",
+      "sub": "NVFP4 + GGUF quants",
+      "all": 26014,
+      "d30": 3747,
+      "repos": 3
+    },
+    {
+      "key": "dory",
+      "label": "Dory-Beam-4B",
+      "sub": "looped-transformer distill",
+      "all": 6460,
+      "d30": 1890,
+      "repos": 3
+    },
+    {
+      "key": "auto",
+      "label": "Auto Series",
+      "sub": "local tool-call safety · v3",
+      "all": 4276,
+      "d30": 913,
+      "repos": 14
+    }
+  ]
+}
